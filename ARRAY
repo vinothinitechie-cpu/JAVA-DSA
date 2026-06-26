@@ -1,1 +1,18 @@
+# Arrays
 
+This folder contains Java solutions to array-based interview questions.
+
+## Problems
+
+| No. | Problem | Difficulty | Status |
+|-----|----------|------------|--------|
+| 01 | Two Sum | Easy | ✅ |
+| 02 | Best Time to Buy and Sell Stock | Easy | ✅ |
+| 03 | Contains Duplicate | Easy | ⏳ |
+| 04 | Maximum Subarray | Medium | ⏳ |
+| 05 | Move Zeroes | Easy | ⏳ |
+| 06 | Product of Array Except Self | Medium | ⏳ |
+| 07 | Rotate Array | Medium | ⏳ |
+| 08 | Majority Element | Easy | ⏳ |
+| 09 | Merge Sorted Array | Easy | ⏳ |
+| 10 | Find Missing Number | Easy | ⏳ |
